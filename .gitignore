@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local media / caches / outputs
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.db
+*.sqlite*
+timeline.json
+
+# Internal planning docs
+design_doc.txt
+prd.json
+skills.md
+tech_stack.txt
+todo_list.txt
+
+# Environment & OS
+.env
+.env.*
+!.env.example
+.DS_Store
